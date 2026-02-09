@@ -1,0 +1,95 @@
+.kanban-card {
+  background: white;
+  border-radius: 6px;
+  padding: 12px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.12);
+  cursor: grab;
+  transition: all 0.2s ease;
+  user-select: none;
+}
+
+.kanban-card:hover {
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+.kanban-card:active {
+  cursor: grabbing;
+}
+
+.kanban-card.dragging {
+  cursor: grabbing;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.25);
+  transform: rotate(3deg);
+}
+
+.card-content {
+  display: flex;
+  justify-content: space-between;
+  align-items: start;
+  gap: 8px;
+}
+
+.card-title {
+  flex: 1;
+  color: #172b4d;
+  font-size: 14px;
+  line-height: 1.5;
+  word-break: break-word;
+  cursor: text;
+}
+
+.delete-btn {
+  background: none;
+  border: none;
+  color: #626f86;
+  font-size: 24px;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  flex-shrink: 0;
+  transition: all 0.2s ease;
+  font-family: inherit;
+}
+
+.delete-btn:hover {
+  background: #ffebe6;
+  color: #de350b;
+  transform: scale(1.1);
+}
+
+.delete-btn:active {
+  transform: scale(0.95);
+}
+
+.card-input {
+  width: 100%;
+  border: 2px solid #0079bf;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 14px;
+  font-family: inherit;
+  outline: none;
+  color: #172b4d;
+  line-height: 1.5;
+}
+
+.card-input:focus {
+  border-color: #0052cc;
+}
+
+@media (max-width: 640px) {
+  .card-title {
+    font-size: 13px;
+  }
+
+  .card-input {
+    font-size: 13px;
+  }
+}
