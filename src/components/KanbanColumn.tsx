@@ -21,7 +21,7 @@ export const KanbanColumn: React.FC<KanbanColumnProps> = ({
   onEditCard,
 }) => {
   const { setNodeRef } = useDroppable({
-    id: column.id,
+    id: column.id || '',
   });
 
   return (
@@ -44,7 +44,7 @@ export const KanbanColumn: React.FC<KanbanColumnProps> = ({
         </div>
       </SortableContext>
 
-      <button className="add-card-btn" onClick={() => onAddCard(column.id)}>
+      <button className="add-card-btn" onClick={() => onAddCard(column.id || '')}>
         + Add Card
       </button>
     </div>

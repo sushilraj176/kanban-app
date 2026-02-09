@@ -1,5 +1,5 @@
 import { create } from 'zustand';
-import { Card, Column, KanbanData } from '../types';
+import { Card, KanbanData } from '../types';
 
 interface KanbanStore extends KanbanData {
   // Actions
